@@ -1,0 +1,4 @@
+WITHDRAWAL: Amount 1000 withdrawn on 13/11/2025 22:16:46. New Balance is 2000WITHDRAWAL: Amount 1000 withdrawn on 13/11/2025 22:18:52. New Balance is 1000WITHDRAWAL: Amount 500 withdrawn on 13/11/2025 22:19:36. New Balance is 1500DEPOSIT: Amount 4000 deposited on 13/11/2025 22:34:39. New Balance is 7000
+DEPOSIT: Amount 4900000000 deposited on 13/11/2025 22:34:50. New Balance is 4900007000
+2
+WITHDRAWAL: Amount 3899999 withdrawn on 13/11/2025 22:35:34. New Balance is 4896107001

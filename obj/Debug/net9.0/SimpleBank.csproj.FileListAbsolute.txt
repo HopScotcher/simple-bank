@@ -1,0 +1,14 @@
+C:\CODING\c-sharp\SimpleBank\bin\Debug\net9.0\SimpleBank.exe
+C:\CODING\c-sharp\SimpleBank\bin\Debug\net9.0\SimpleBank.deps.json
+C:\CODING\c-sharp\SimpleBank\bin\Debug\net9.0\SimpleBank.runtimeconfig.json
+C:\CODING\c-sharp\SimpleBank\bin\Debug\net9.0\SimpleBank.dll
+C:\CODING\c-sharp\SimpleBank\bin\Debug\net9.0\SimpleBank.pdb
+C:\CODING\c-sharp\SimpleBank\obj\Debug\net9.0\SimpleBank.GeneratedMSBuildEditorConfig.editorconfig
+C:\CODING\c-sharp\SimpleBank\obj\Debug\net9.0\SimpleBank.AssemblyInfoInputs.cache
+C:\CODING\c-sharp\SimpleBank\obj\Debug\net9.0\SimpleBank.AssemblyInfo.cs
+C:\CODING\c-sharp\SimpleBank\obj\Debug\net9.0\SimpleBank.csproj.CoreCompileInputs.cache
+C:\CODING\c-sharp\SimpleBank\obj\Debug\net9.0\SimpleBank.dll
+C:\CODING\c-sharp\SimpleBank\obj\Debug\net9.0\refint\SimpleBank.dll
+C:\CODING\c-sharp\SimpleBank\obj\Debug\net9.0\SimpleBank.pdb
+C:\CODING\c-sharp\SimpleBank\obj\Debug\net9.0\SimpleBank.genruntimeconfig.cache
+C:\CODING\c-sharp\SimpleBank\obj\Debug\net9.0\ref\SimpleBank.dll

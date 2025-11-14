@@ -1,0 +1,27 @@
+Project 3: Simple Bank Account Manager
+
+This project is perfect for focusing on Access Modifiers and Properties, which are central to OOP. It also provides a clear use case for Exceptions.
+
+    Core Idea: Create a BankAccount class that allows a user to deposit and withdraw money, but prevents them from overdrawing.
+
+    Topics Used:
+
+        Class/Members: Create a BankAccount class.
+
+        Access Modifiers: The account's _balance field must be private.
+
+        Properties: Expose the balance using a public property Balance that has a public get but a private set. This means only methods inside the class (like Deposit) can change the balance.
+
+        Constructor: A constructor that takes an initial deposit and account holder name.
+
+        Methods: public void Deposit(decimal amount) and public void Withdraw(decimal amount).
+
+        Exceptions:
+
+            In Deposit, if amount is ≤0, throw an ArgumentOutOfRangeException.
+
+            In Withdraw, if amount > Balance, throw an InvalidOperationException("Insufficient funds.").
+
+        Main Program: The Main method will create a BankAccount object and use a try-catch block to handle the exceptions when calling Withdraw.
+
+        Files (Bonus): After every successful transaction, use File.AppendAllText("log.txt", ...) to write a record of the transaction.
